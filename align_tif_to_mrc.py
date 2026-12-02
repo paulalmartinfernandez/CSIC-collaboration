@@ -10,15 +10,15 @@ import numpy as np
 import tifffile
 
 
-MRC_PATH = Path("datos/20161129_SURFACTANTE_TOMO_09_norm_3DS30_bin2.mrc")
-TIF_DIR = Path("datos")
+MRC_PATH = Path("datasets_publicos/sample_dataset2/25oct20a_Position_10.mrc")
+TIF_DIR = Path("datasets_publicos/sample_dataset2")
 TIF_PATTERN = "*.tif"
 MAX_Z_CANDIDATES = 3
 REFINE_RADIUS_Z = 3
 REFINE_RADIUS_XY = 8
 NCC_STRIDE = 8
-OUTPUT_MERGED_TIF = Path("output/merged_from_annotations.tif")
-OUTPUT_MERGED_CLASSES_TIF = Path("output/merged_from_annotations_classes.tif")
+OUTPUT_MERGED_TIF = Path("sample_dataset2/annotations/merged_from_annotations.tif")
+OUTPUT_MERGED_CLASSES_TIF = Path("sample_dataset2/annotations/merged_from_annotations_classes.tif")
 
 
 @dataclass

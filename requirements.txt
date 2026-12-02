@@ -18,3 +18,5 @@ wandb
 tifffile
 mrcfile
 matplotlib
+umap-learn 
+transformers
