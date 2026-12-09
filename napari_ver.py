@@ -4,9 +4,10 @@ import napari, mrcfile
 import numpy as np
 from pathlib import Path
 
-carpeta = Path(r"C:\Users\pauum\Desktop\PAULA\uni\MASTER\TFM\CRYOEM\Proyecto\datasets_publicos\10490\tomogramas_recortados")
-original = carpeta / "sample_1_10490__z037-100.mrc"
-filtrados = sorted(carpeta.glob("sample_1_10490__*.mrc"))
+carpeta = Path(r"C:\Users\paula\Desktop\uni\MASTER\TFM\CSIC-collaboration\datos")
+original = carpeta / "20161129_SURFACTANTE_TOMO_09_norm_3DS30_bin2.mrc"
+carpeta_filtrados = carpeta / "limpieza_01"
+filtrados = sorted(carpeta_filtrados.glob("20161129_SURFACTANTE_TOMO_09_norm_3DS30_bin2*.mrc"))
 
 def cargar(p):
     with mrcfile.mmap(p, permissive=True) as m:

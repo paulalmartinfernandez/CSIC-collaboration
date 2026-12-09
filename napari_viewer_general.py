@@ -1,7 +1,7 @@
 import napari, mrcfile, tifffile as tiff, numpy as np
 from pathlib import Path
 
-mrc_path = Path(r"datasets_publicos\sample_dataset2\25oct20a_Position_10.mrc" )
+mrc_path = Path(r"datos\20161129_SURFACTANTE_TOMO_09_norm_3DS30_bin2.mrc" )
 with mrcfile.mmap(mrc_path, permissive=True) as m:
     tomo = np.asarray(m.data)
     vox = m.voxel_size
